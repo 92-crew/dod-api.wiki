@@ -25,7 +25,7 @@ create index dod_members_updatedAt_index
 ```
 
 ---
-##회원등록
+## 회원등록
 request
 `/api/v1/member/join`
 ```json
@@ -36,5 +36,5 @@ request
 }
 ```
 
-##중복 email 조회
-##로그인
+## 중복 email 조회
+## 로그인
