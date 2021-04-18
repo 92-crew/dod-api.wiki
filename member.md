@@ -11,8 +11,7 @@ create table dod_members
 	updatedAt datetime default CURRENT_TIMESTAMP not null,
 	constraint dod_members_pk
 		primary key (memberId)
-)
-comment 'doordie 회원테이블';
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 comment 'doordie 회원테이블';
 
 create index dod_members_createdAt_index
 	on dod_members (createdAt);
