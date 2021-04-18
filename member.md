@@ -25,6 +25,16 @@ create index dod_members_updatedAt_index
 ```
 
 ---
-회원등록
-중복 email 조회
-로그인
+##회원등록
+request
+`/api/v1/member/join`
+```json
+{
+  "email": "sample@sample.com",
+  "name": "샘플",
+  "password": "sample"
+}
+```
+
+##중복 email 조회
+##로그인
