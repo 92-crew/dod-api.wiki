@@ -1,3 +1,5 @@
+db SQL
+
 ```sql
 create table dod_members
 (
@@ -22,3 +24,8 @@ create index dod_members_updatedAt_index
 	on dod_members (updatedAt);
 
 ```
+
+---
+회원등록
+중복 email 조회
+로그인
