@@ -7,5 +7,5 @@
 ```
 docker-compose up -d
 ```
-up : docker 컨테이너 업로드
--d : 백그라운드에서 수행
+  - up : docker 컨테이너 업로드
+  - `-d` : 백그라운드에서 수행
