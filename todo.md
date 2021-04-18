@@ -1,3 +1,5 @@
+todo table SQL
+
 ```sql
 create table dod_content.dod_todos
 (
@@ -25,3 +27,9 @@ create index dod_todos_updatedAt_index
 	on dod_todos (updatedAt);
 
 ```
+
+----
+todos 조회
+todo 등록
+todo 수정
+todo 삭제
