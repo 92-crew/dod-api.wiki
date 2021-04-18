@@ -14,8 +14,7 @@ create table dod_content.dod_todos
 	updatedBy varchar(100) not null,
 	constraint dod_todos_pk
 		primary key (id)
-)
-comment 'doordie 투두리스트';
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 comment 'doordie 투두리스트';
 
 create index dod_todos_createdAt_index
 	on dod_todos (createdAt);
