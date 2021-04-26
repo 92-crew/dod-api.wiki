@@ -57,9 +57,7 @@ request
 response
 ```json
 200 OK
-{
-   true // or false
-}
+true // or false
 ```
 
 ## 로그인
