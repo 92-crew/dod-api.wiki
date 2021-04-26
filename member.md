@@ -36,8 +36,8 @@ request
 }
 ```
 response
-`200 OK`
 ```json
+200 OK
 {
   "email": "sample@sample.com",
   "name": "샘플"
