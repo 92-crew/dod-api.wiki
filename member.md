@@ -66,7 +66,7 @@ request
 ```json
 {
   "email": "sample@sample.com",
-  "name": "샘플"
+  "password": "sample"
 }
 ```
 response
