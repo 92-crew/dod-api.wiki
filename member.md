@@ -55,9 +55,11 @@ response
 request
 `GET /api/v1/member/check/duplicate?email=sample@sample.com`
 response
-`200 OK`
 ```json
-true // or false
+200 OK
+{
+   true // or false
+}
 ```
 
 ## 로그인
