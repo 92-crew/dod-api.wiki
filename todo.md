@@ -135,3 +135,19 @@ response
    "message": "할일 조회에 실패했습니다." // 없는 todoId 일 경우
 }
 ```
+
+## todo 제거
+request
+```
+DELETE /api/content/v1/todo/{id}
+```
+```json
+{
+}
+```
+response
+```json
+200 OK
+{
+}
+```
