@@ -27,7 +27,7 @@ create index dod_members_updatedAt_index
 ---
 ## 회원등록
 request
-`/api/v1/member/join`
+`POST /api/v1/member/join`
 ```json
 {
   "email": "sample@sample.com",
@@ -35,6 +35,52 @@ request
   "password": "sample"
 }
 ```
+response
+`200 OK`
+```json
+{
+  "email": "sample@sample.com",
+  "name": "샘플"
+}
+```
+```json
+400 Bad Request
+{
+   "status": 400,
+   "message": "이메일은 200자 이내여야 합니다."
+}
+```
 
 ## 중복 email 조회
+request
+`GET /api/v1/member/check/duplicate?email=sample@sample.com`
+response
+`200 OK`
+```json
+true // or false
+```
+
 ## 로그인
+request
+`POST /api/v1/member/login`
+```json
+{
+  "email": "sample@sample.com",
+  "name": "샘플"
+}
+```
+response
+```json
+200 OK
+{
+  "email": "sample@sample.com",
+  "name": "샘플"
+}
+```
+```json
+500 Internal Server Error
+{
+   "status": 500,
+   "message": "로그인에 실패하였습니다. 이메일, 비밀번호를 다시 확인해주세요."
+}
+```
