@@ -28,7 +28,110 @@ create index dod_todos_updatedAt_index
 ```
 
 ----
-todos 조회
-todo 등록
-todo 수정
-todo 삭제
+## todo 리스트 조회
+request
+```
+GET /api/content/v1/todos 
+--header 'x-dod-mid: 2'
+```
+```json
+{
+}
+```
+response
+```json
+200 OK
+[
+   {
+     "id": 1,
+     "memberId": 2,
+     "title": "할일1",
+     "status": "UNRESOLVED",
+     "dueDate": "2021-04-26"
+   }, {
+     "id": 2,
+     "memberId": 2,
+     "title": "할일2",
+     "status": "RESOLVED",
+     "dueDate": "2021-04-26"
+   }
+]
+```
+```json
+401 Unauthorized
+{
+   "status": 401,
+   "message": "회원정보를 찾을 수 없습니다."
+}
+```
+
+## todo 단일 조회
+request
+`GET /api/content/v1/todo/{id}`
+response
+```json
+200 OK
+{
+     "id": 1,
+     "memberId": 2,
+     "title": "할일1",
+     "status": "UNRESOLVED",
+     "dueDate": "2021-04-26"
+}
+```
+
+## todo 신규 생성
+request
+```
+POST /api/content/v1/todo
+--header 'x-dod-mid: 2'
+```
+```json
+{
+     "title": "새 할일",
+     "status": "UNRESOLVED",
+     "dueDate": "2021-04-26"
+}
+```
+response
+```json
+200 OK
+{
+     "id": 3,
+     "memberId": 2,
+     "title": "새 할일",
+     "status": "UNRESOLVED",
+     "dueDate": "2021-04-26"
+}
+```
+
+## todo 수정
+request
+```
+PUT /api/content/v1/todo/{id}
+```
+```json
+{
+     "title": "새 할일",
+     "status": "RESOLVED",
+     "dueDate": "2021-04-26"
+}
+```
+response
+```json
+200 OK
+{
+     "id": 3,
+     "memberId": 2,
+     "title": "새 할일",
+     "status": "RESOLVED",
+     "dueDate": "2021-04-26"
+}
+```
+```json
+500 Internal Server Error
+{
+   "status": 500,
+   "message": "할일 조회에 실패했습니다." // 없는 todoId 일 경우
+}
+```
