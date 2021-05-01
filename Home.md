@@ -4,7 +4,7 @@
 #### AWS 인스턴스 public DNS
 [ec2-3-13-48-228.us-east-2.compute.amazonaws.com](ec2-3-13-48-228.us-east-2.compute.amazonaws.com)
 
-ssh 접속방법
+#### ssh 접속방법
 `ssh -i <Your.pem> ec2-user@<YourPublicServerIP>`
 - defaulte user name : ec2-user
 
