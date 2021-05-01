@@ -1,5 +1,4 @@
 ## Welcome to the dod-api wiki!
----
 
 ### 인스턴스 정보
 #### AWS 인스턴스 public DNS
