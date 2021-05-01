@@ -12,3 +12,6 @@
 #### 인바운드 정책
 1. SSH - 0.0.0.0/0:22
 2. SSH - 현아맥북 로컬:22
+
+### 인스턴스 배포
+[EC2 에 docker 설치 후 배포](https://megazonedsg.github.io/1-Make-Docker/)
