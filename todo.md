@@ -42,19 +42,38 @@ response
 ```json
 200 OK
 [
-   {
-     "id": 1,
-     "memberId": 2,
-     "title": "할일1",
-     "status": "UNRESOLVED",
-     "dueDate": "2021-04-26"
-   }, {
-     "id": 2,
-     "memberId": 2,
-     "title": "할일2",
-     "status": "RESOLVED",
-     "dueDate": "2021-04-26"
-   }
+    {
+        "dueDate": "2021-04-26",
+        "todos": [
+            {
+                "id": 1,
+                "memberId": 2,
+                "title": "할일1",
+                "status": "UNRESOLVED"
+            }, {
+                "id": 2,
+                "memberId": 2,
+                "title": "할일2",
+                "status": "RESOLVED"
+            }
+        ]
+    }, 
+    {
+        "dueDate": "2021-04-30",
+        "todos": [
+            {
+                "id": 3,
+                "memberId": 2,
+                "title": "할일3",
+                "status": "UNRESOLVED"
+            }, {
+                "id": 4,
+                "memberId": 2,
+                "title": "할일4",
+                "status": "UNRESOLVED"
+            }
+        ]
+    }
 ]
 ```
 ```json
