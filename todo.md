@@ -50,13 +50,13 @@ response
                 "memberId": 2,
                 "title": "할일1",
                 "status": "UNRESOLVED",
-                "dueDate": "2021년 04월 26일"
+                "dueDate": "2021-04-26"
             }, {
                 "id": 2,
                 "memberId": 2,
                 "title": "할일2",
                 "status": "RESOLVED",
-                "dueDate": "2021년 04월 26일"
+                "dueDate": "2021-04-26"
             }
         ]
     }, 
@@ -68,13 +68,13 @@ response
                 "memberId": 2,
                 "title": "할일3",
                 "status": "UNRESOLVED",
-                "dueDate": "2021년 04월 30일"
+                "dueDate": "2021-04-30"
             }, {
                 "id": 4,
                 "memberId": 2,
                 "title": "할일4",
                 "status": "UNRESOLVED",
-                "dueDate": "2021년 04월 30일"
+                "dueDate": "2021-04-30"
             }
         ]
     }
