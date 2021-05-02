@@ -41,44 +41,47 @@ GET /api/content/v1/todos
 response
 ```json
 200 OK
-[
-    {
-        "dueDate": "2021년 04월 26일",
-        "todos": [
-            {
-                "id": 1,
-                "memberId": 2,
-                "title": "할일1",
-                "status": "UNRESOLVED",
-                "dueDate": "2021-04-26"
-            }, {
-                "id": 2,
-                "memberId": 2,
-                "title": "할일2",
-                "status": "RESOLVED",
-                "dueDate": "2021-04-26"
-            }
-        ]
-    }, 
-    {
-        "dueDate": "2021년 04월 30일",
-        "todos": [
-            {
-                "id": 3,
-                "memberId": 2,
-                "title": "할일3",
-                "status": "UNRESOLVED",
-                "dueDate": "2021-04-30"
-            }, {
-                "id": 4,
-                "memberId": 2,
-                "title": "할일4",
-                "status": "UNRESOLVED",
-                "dueDate": "2021-04-30"
-            }
-        ]
-    }
-]
+{
+    "contents": [
+        {
+            "dueDateString": "2021년 04월 26일", // String
+            "todos": [
+                {
+                    "id": 1,
+                    "memberId": 2,
+                    "title": "할일1",
+                    "status": "UNRESOLVED",
+                    "dueDate": "2021-04-26" // Date
+                }, {
+                    "id": 2,
+                    "memberId": 2,
+                    "title": "할일2",
+                    "status": "RESOLVED",
+                    "dueDate": "2021-04-26"
+                }
+            ]
+        }, 
+        {
+            "dueDateString": "2021년 04월 30일",
+            "todos": [
+                {
+                    "id": 3,
+                    "memberId": 2,
+                    "title": "할일3",
+                    "status": "UNRESOLVED",
+                    "dueDate": "2021-04-30"
+                }, {
+                    "id": 4,
+                    "memberId": 2,
+                    "title": "할일4",
+                    "status": "UNRESOLVED",
+                    "dueDate": "2021-04-30"
+                }
+            ]
+        }
+    ]
+}
+
 ```
 ```json
 401 Unauthorized
