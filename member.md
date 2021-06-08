@@ -73,6 +73,7 @@ response
 ```json
 200 OK
 {
+  "id" 1,
   "email": "sample@sample.com",
   "name": "샘플"
 }
