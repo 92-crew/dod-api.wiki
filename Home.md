@@ -8,7 +8,9 @@
 `ssh -i <Your.pem> ec2-user@<YourPublicServerIP>`
 - defaulte user name : ec2-user
 - user name : **crew92**
+
 ```ssh crew92@<Host or IP>```
+
 - [AWS 공식 가이드 - ssh 로 인스턴스 접근](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstancesLinux.html)
 
 #### 인바운드 정책
