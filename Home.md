@@ -1,4 +1,4 @@
-## Welcome to the dod-api wiki!
+## Welcome to the _DO OR DIE_ wiki!
 
 ### 인스턴스 정보
 #### AWS 인스턴스 public DNS
