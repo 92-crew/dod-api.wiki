@@ -2,14 +2,14 @@
 
 ### 인스턴스 정보
 #### AWS 인스턴스 public DNS
-[ec2-3-13-48-228.us-east-2.compute.amazonaws.com](ec2-3-13-48-228.us-east-2.compute.amazonaws.com)
+[http://ec2-18-117-246-33.us-east-2.compute.amazonaws.com](http://ec2-18-117-246-33.us-east-2.compute.amazonaws.com)
 
 #### ssh 접속방법
-`ssh -i <Your.pem> ec2-user@<YourPublicServerIP>`
-- defaulte user name : ec2-user
-- user name : **crew92**
+`ssh -i <Your.pem> ubuntu@<YourPublicServerIP>`
+1. defaulte user name : ubuntu
 
-```ssh crew92@<Host or IP>```
+`ssh crew92@<Host or IP>`
+3. custom user name : **crew92**
 
 - [AWS 공식 가이드 - ssh 로 인스턴스 접근](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstancesLinux.html)
 
