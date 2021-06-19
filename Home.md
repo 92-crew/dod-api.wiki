@@ -18,4 +18,4 @@
 
 ### 인스턴스 배포
 1. [EC2 에 docker 설치 후 배포](https://megazonedsg.github.io/1-Make-Docker/)
-2. **Jenkins 로 서비스 배포** : <Host or IP>:9090
+2. **Jenkins 로 서비스 배포** : {Host or IP}:9090
