@@ -9,7 +9,8 @@
 1. defaulte user name : ubuntu
 
 `ssh crew92@<Host or IP>`
-3. custom user name : **crew92**
+
+2. custom user name : **crew92**
 
 - [AWS 공식 가이드 - ssh 로 인스턴스 접근](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstancesLinux.html)
 
