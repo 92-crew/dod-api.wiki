@@ -96,11 +96,11 @@ response
 }
 ```
 ```json
-500 Internal Server Error
+400 Bad Request
 {
   "timestamp": "2021-06-19T16:31:22.058242",
-  "status": 500,
-  "error": "INTERNAL_SERVER_ERROR",
+  "status": 400,
+  "error": "BAD_REQUEST",
   "message": "로그인에 실패하였습니다. 이메일, 비밀번호를 다시 확인해주세요.",
   "path": "/api/v1/member/login"
 }
