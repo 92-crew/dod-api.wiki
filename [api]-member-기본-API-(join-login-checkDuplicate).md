@@ -1,0 +1,1 @@
+[api] member 기본 API (join/login/checkDuplicate) 
