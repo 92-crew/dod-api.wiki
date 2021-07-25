@@ -16,6 +16,8 @@ OpenID Authentication의 줄임말로서, 말 그대로 인터넷 사용자들�
 
 (F) 리소스 서버가 액세스 토큰의 유효성을 검사하고 유효한 경우 요청을 처리합니다.
 
+생활코딩 설명 동영상 : https://opentutorials.org/course/3405
+
 
 ## OAuth 1.0? OAuth 2.0?
 
