@@ -11,9 +11,7 @@ OpenID Authentication의 줄임말로서, 말 그대로 인터넷 사용자들�
 (A) Client 가 Resource Owner 에게 승인을 요청합니다.
 >sns 로그인 버튼 클릭 & 접근 동의버튼 or 아이디/비번 입력
 
-(B) Client 는 Resource Owner 의 권한을 나타내는 자격 증명 권한(authorization code/grant)을 받습니다.
-
-인증 권한 타입은 Client 가 인증을 요청할 때 사용하는 메소드나 Authorization Server 가 지원하는 타입에 의존합니다.
+(B) Client 는 Resource Owner 의 권한을 나타내는 자격 증명 권한(authorization code/grant)을 받습니다. 인증 권한 타입은 Client 가 인증을 요청할 때 사용하는 메소드나 Authorization Server 가 지원하는 타입에 의존합니다.
 >버튼 누를때 날리는 URL의 scope 파라미터 값
 
 (C) Client 가 권한 부여 서버로 인증하고 갖고 있는 권한 부여를 표시하여 Access token 을 요청합니다.
