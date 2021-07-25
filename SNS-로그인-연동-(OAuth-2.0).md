@@ -54,9 +54,9 @@ OAuth 2.0의 특징은 다음과 같다.
 ***
 
 ## Apple
-1. overview : https://developer.apple.com/documentation/sign_in_with_apple/sign_in_with_apple_rest_api/authenticating_users_with_sign_in_with_apple
-2. ios 가이드 : https://developer.apple.com/documentation/authenticationservices/implementing_user_authentication_with_sign_in_with_apple
-3. ios 버튼 가이드 : https://developer.apple.com/documentation/sign_in_with_apple/sign_in_with_apple_js/displaying_sign_in_with_apple_buttons
-4. 버튼 가이드라인 : https://appleid.apple.com/signinwithapple/button
-5. js 가이드 : https://developer.apple.com/documentation/sign_in_with_apple/sign_in_with_apple_js/configuring_your_webpage_for_sign_in_with_apple
+1. [overview](https://developer.apple.com/documentation/sign_in_with_apple/sign_in_with_apple_rest_api/authenticating_users_with_sign_in_with_apple)
+2. [ios 가이드](https://developer.apple.com/documentation/authenticationservices/implementing_user_authentication_with_sign_in_with_apple)
+3. [ios 버튼 가이드](https://developer.apple.com/documentation/sign_in_with_apple/sign_in_with_apple_js/displaying_sign_in_with_apple_buttons)
+4. [버튼 가이드라인](https://appleid.apple.com/signinwithapple/button)
+5. [js 가이드](https://developer.apple.com/documentation/sign_in_with_apple/sign_in_with_apple_js/configuring_your_webpage_for_sign_in_with_apple)
 
