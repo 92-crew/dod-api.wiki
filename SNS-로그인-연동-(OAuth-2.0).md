@@ -1,4 +1,5 @@
-SNS 로그인 연동 원리
+## OAuth2.0 이란?
+OpenID Authentication의 줄임말로서, 말 그대로 인터넷 사용자들이 비밀번호를 제공하지 않고 다른 웹사이트 상의 자신들의 정보로 웹 사이트나 애플리케이션의 접근 권한을 부여할 수 있는 공통적인 수단으로 사용되는, 접근 위임을 위한 개방형 표준입니다.
 
 ### 로그인 버튼 디자인 가이드라인
 1. [애플](https://appleid.apple.com/signinwithapple/button)
@@ -18,4 +19,6 @@ OAuth 2.0의 특징은 다음과 같다.
 - Access Token 갱신 OAuth 1.0에서 Access Token을 받으면 Access Token을 계속 사용할 수 있었다. 트위터의 경우에는 Access Token을 만료시키지 않는다. OAuth 2.0에서는 보안 강화를 위해 Access Token의 Life-time을 지정할 수 있도록 했다.
 
 
-출처 : https://d2.naver.com/helloworld/24942
+출처
+- [OAuth 와 춤을 (Naver Developer)](https://d2.naver.com/helloworld/24942)
+- [https://velog.io/@devsh/OAuth-2.0-%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC](OAuth 2.0 에 대하여)
