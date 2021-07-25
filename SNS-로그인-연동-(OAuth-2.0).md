@@ -1,6 +1,8 @@
 ## OAuth2.0 이란?
 OpenID Authentication의 줄임말로서, 말 그대로 인터넷 사용자들이 비밀번호를 제공하지 않고 다른 웹사이트 상의 자신들의 정보로 웹 사이트나 애플리케이션의 접근 권한을 부여할 수 있는 공통적인 수단으로 사용되는, 접근 위임을 위한 개방형 표준입니다.
 
+![oauth 플로우](https://media.vlpt.us/images/devsh/post/7c0829a4-c244-4bd5-b2e2-f9f1ecbba92c/image.png)
+
 ### 로그인 버튼 디자인 가이드라인
 1. [애플](https://appleid.apple.com/signinwithapple/button)
 
