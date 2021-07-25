@@ -15,6 +15,7 @@ OAuth 2.0의 특징은 다음과 같다.
 - 웹 애플리케이션이 아닌 애플리케이션 지원 강화
 - 암호화가 필요 없음 HTTPS를 사용하고 HMAC을 사용하지 않는다.
 - Siganature 단순화 정렬과 URL 인코딩이 필요 없다.
+- Access Token 갱신 OAuth 1.0에서 Access Token을 받으면 Access Token을 계속 사용할 수 있었다. 트위터의 경우에는 Access Token을 만료시키지 않는다. OAuth 2.0에서는 보안 강화를 위해 Access Token의 Life-time을 지정할 수 있도록 했다.
+
 
 출처 : https://d2.naver.com/helloworld/24942
-- Access Token 갱신 OAuth 1.0에서 Access Token을 받으면 Access Token을 계속 사용할 수 있었다. 트위터의 경우에는 Access Token을 만료시키지 않는다. OAuth 2.0에서는 보안 강화를 위해 Access Token의 Life-time을 지정할 수 있도록 했다.
