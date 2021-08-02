@@ -49,7 +49,7 @@ OAuth 2.0의 특징은 다음과 같다.
 출처
 - [OAuth 와 춤을 (Naver Developer)](https://d2.naver.com/helloworld/24942)
 - [OAuth 2.0 에 대하여](https://velog.io/@devsh/OAuth-2.0-%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC)
-
+- https://deeplify.dev/back-end/spring/oauth2-social-login#%EC%8A%A4%ED%94%84%EB%A7%81%EB%B6%80%ED%8A%B8-%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8
 
 ***
 
