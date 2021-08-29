@@ -71,12 +71,14 @@ dod_members_sns table 추가
 - memberStatus : LINKED, CI_MATCHED, UNLINKED
 
 dod_members ci 컬럼 추가
+
 dod_members_login table 추가
 - mid
 - loginStatus
 - loginIp
 - lastLoginAt
 
+***
 
 1. token 발급 api
 - redirectUrl
@@ -90,6 +92,7 @@ dod_members_login table 추가
 3. vender email 로 탈퇴회원인지 확인 (to-do)
 
 4. 로그인 처리
+
 4.1 회원정보 없다면 가입 처리
 - mid + vender UserInfo 테이블에 저장
 -- 이름이 없는 경우 default 세팅 or members 에서 이름 사용
