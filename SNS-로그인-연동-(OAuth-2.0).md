@@ -71,6 +71,11 @@ dod_members_sns table 추가
 - memberStatus : LINKED, CI_MATCHED, UNLINKED
 
 dod_members ci 컬럼 추가
+dod_members_login table 추가
+- mid
+- loginStatus
+- loginIp
+- lastLoginAt
 
 
 1. token 발급 api
@@ -79,7 +84,7 @@ dod_members ci 컬럼 추가
 - appType
 
 2. userInfo 조회 api
-- email, phone_number, ci, gender, birthday, birthYear 등 필요정보 추리기
+- email, phone_number, ci, birthday, birthYear 등 필요정보 추리기
 
 2.1 이용약관 동의 여부 조회
 3. vender email 로 탈퇴회원인지 확인 (to-do)
@@ -91,6 +96,6 @@ dod_members ci 컬럼 추가
 - 이메일 중복 체크
 - 
 
-4.2 회원정보 있다면 
+4.2 회원정보 있다면 login status update
 
 
