@@ -68,7 +68,7 @@ dod_members_sns table 추가
 - mid
 - venderType : APPLE, KAKAO
 - venderUserId
-- memberStatus : LINKED, CI_MATCHED, UNLINKED
+- memberStatus : LINKED, UNLINKED
 
 dod_members_login table 추가
 - mid
