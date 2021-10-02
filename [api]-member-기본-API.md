@@ -89,7 +89,7 @@ response
 true // or false
 ```
 
-## 로그인 여부 확인
+## 로그인 여부 확인 (메인페이지 리다이렉트시)
 request
 `GET /api/v1/member/isLogin?memberId=1`
 
@@ -97,7 +97,9 @@ response
 ```json
 200 OK
 {
-   true
+  "memberId": 1,
+  "email": "sample@sample.com",
+  "name": "샘플"
 }
 ```
 
@@ -107,7 +109,7 @@ request
 
 response
 ```json
-200 OK (void)
+200 OK (void) // 캐시던지.. 로컬설정한거 비우고 로그인화면 리다이렉트
 {
 }
 ```
@@ -119,5 +121,37 @@ response
   "error": "BAD_REQUEST",
   "message": "회원정보가 존재하지 않아 로그아웃에 실패했습니다.",
   "path": "/api/v1/member/logout"
+}
+```
+
+## 탈퇴
+request
+`DELETE /api/v1/member/withdraw?memberId=1`
+
+response
+```json
+200 OK
+{
+    true // "회원 탈퇴에 성공했습니다." 내려주셈
+}
+```
+```json
+404 Not Found (요청 MemberId null일 경우)
+{
+  "timestamp": "2021-06-19T16:31:22.058242",
+  "status": 404,
+  "error": "NOT_FOUND",
+  "message": "존재하지 않는 회원정보입니다.",
+  "path": "/api/v1/member/withdraw"
+}
+```
+```json
+500 Internal Server Error (서버 오류로 DB remove 실패했을때)
+{
+  "timestamp": "2021-06-19T16:31:22.058242",
+  "status": 500,
+  "error": "INTERNAL_SERVER_ERROR",
+  "message": "시스템 오류로 탈퇴가 불가능합니다.",
+  "path": "/api/v1/member/withdraw"
 }
 ```
