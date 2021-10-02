@@ -95,11 +95,20 @@ request
 
 response
 ```json
-200 OK
+200 OK (로그인상태일때)
 {
   "memberId": 1,
   "email": "sample@sample.com",
   "name": "샘플"
+}
+```
+401 Unauthorized
+{
+  "timestamp": "2021-06-19T16:31:22.058242",
+  "status": 401,
+  "error": "UNAUTHORIZED",
+  "message": "로그인이 필요합니다.",
+  "path": "/api/v1/member/isLogin"
 }
 ```
 
