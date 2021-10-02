@@ -24,3 +24,17 @@ create index dod_members_updatedAt_index
 
 ```
 
+컬럼 추가 (21.10.02)
+```sql
+alter table dod_members
+	add joinType varchar(50) null;
+
+alter table dod_members
+	add status varchar(50) null;
+
+alter table dod_members
+	add isLoggedIn tinyint(1) null;
+
+alter table dod_members
+	add lastLoggedInAt datetime null;
+```
