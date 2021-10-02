@@ -1,6 +1,7 @@
 ## auth 토큰 등록
 request
 `POST /api/v1/member/login/sns/token/{venderType:KAKAO|APPLE}`
+
 header `Authorization Bearer 1ab3dsfx...`
 ```json
 {
