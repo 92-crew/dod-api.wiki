@@ -97,7 +97,7 @@ response
 ```json
 200 OK (로그인상태일때)
 {
-  "memberId": 1,
+  "id": 1,
   "email": "sample@sample.com",
   "name": "샘플"
 }
