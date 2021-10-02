@@ -142,7 +142,10 @@ response
 ```json
 200 OK
 {
-    true // "회원 탈퇴에 성공했습니다." 내려주셈
+  "id": 1,
+  "email": "sample@sample.com",
+  "status": "WITHDRAWN",
+  "name": "샘플"
 }
 ```
 ```json
