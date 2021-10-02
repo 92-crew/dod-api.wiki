@@ -78,3 +78,46 @@ response
   "path": "/api/v1/member/login"
 }
 ```
+
+
+## 중복 email 조회
+request
+`GET /api/v1/member/check/duplicate?email=sample@sample.com`
+response
+```json
+200 OK
+true // or false
+```
+
+## 로그인 여부 확인
+request
+`GET /api/v1/member/isLogin?memberId=1`
+
+response
+```json
+200 OK
+{
+   true
+}
+```
+
+## 로그아웃
+request
+`POST /api/v1/member/logout?memberId=1`
+
+response
+```json
+200 OK (void)
+{
+}
+```
+```json
+400 Bad Request
+{
+  "timestamp": "2021-06-19T16:31:22.058242",
+  "status": 400,
+  "error": "BAD_REQUEST",
+  "message": "회원정보가 존재하지 않아 로그아웃에 실패했습니다.",
+  "path": "/api/v1/member/logout"
+}
+```
