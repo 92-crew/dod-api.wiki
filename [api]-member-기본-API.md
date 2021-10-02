@@ -102,6 +102,7 @@ response
   "name": "샘플"
 }
 ```
+```
 401 Unauthorized
 {
   "timestamp": "2021-06-19T16:31:22.058242",
